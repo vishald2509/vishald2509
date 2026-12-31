@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Vishal 👋
 
-<!--
-**vishald2509/vishald2509** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack developer from Bangalore with 4+ years of experience in Java, Spring Boot, Node.js, React and AWS.
 
-Here are some ideas to get you started:
+- 🔐 Most of my work has been in auth and user management
+- ☁️ At BYJU'S, I worked on a MongoDB migration and on cutting AWS costs
+- 🤖 Right now I'm learning AI by building projects. Stay tuned for updates!
+- 🤝 Learning AI too? Reach out, I'm always up for co-learning
+- 📦 I made [rate-limiter-sentry](https://github.com/vishald2509/rate-limiter-sentry), a rate limiter for Node.js services
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech:** Java, Spring Boot, Node.js, Express, React, PostgreSQL, MongoDB, Redis, Docker, AWS
+
+📫 [LinkedIn](https://www.linkedin.com/in/vd2509) | vishald2509@gmail.com
